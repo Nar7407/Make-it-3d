@@ -1,0 +1,13 @@
+{
+  "max_shift": 0.013,
+  "convergence": 0.45,
+  "smooth_prev": 0.65,
+  "quality_mode": 1,
+  "depth_size": 252,
+  "invert": false,
+  "enable_3d": true,
+  "show_hud": false,
+  "subtitle_lock": true,
+  "letterbox_crop": false,
+  "preset_index": 0
+}
